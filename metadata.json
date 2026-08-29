@@ -1,0 +1,7 @@
+{
+  "name": "Word OS",
+  "description": "An intelligent Android-compatible operating system environment featuring full Google Play Services compatibility, Gemini multi-turn AI assistant, system apps, and cloud sync.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
